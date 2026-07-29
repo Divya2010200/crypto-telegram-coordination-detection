@@ -1,0 +1,20 @@
+# Credentials and sessions - NEVER commit these
+config.py
+*.session
+*.session-journal
+
+# Raw scraped data - keep local, don't publish
+data/raw/
+*.csv
+*.json
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+venv/
+.env
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,9 @@
+telethon
+pandas
+numpy
+matplotlib
+seaborn
+sentence-transformers
+networkx
+python-louvain
+scikit-learn
